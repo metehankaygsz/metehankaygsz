@@ -25,7 +25,7 @@
       <td width="50%" valign="top">
         <a href="https://github.com/metehankaygsz/dashline"><strong>dashline</strong></a><br />
         A minimal Android launcher for car head units — clock, weather, media controls and app shortcuts. Works down to Android 4.4, no Google Play Services required.<br />
-        <sub>Kotlin · ★ 47 · ⑂ 12</sub>
+        <sub>Kotlin · ★ 48 · ⑂ 12</sub>
       </td>
       <td width="50%" valign="top">
         <a href="https://github.com/metehankaygsz/bcm94360cd-linux"><strong>bcm94360cd-linux</strong></a><br />
@@ -82,7 +82,7 @@
 | Public repositories | **16** |
 | Original public projects | **10** |
 | Followers | **13** |
-| Stars on original repositories | **53** |
+| Stars on original repositories | **54** |
 | Contributions in the last 12 months | **437** |
 | — commits | **89** |
 | — pull requests | **12** |
@@ -183,5 +183,5 @@ C           █░░░░░░░░░░░░░░░░░░░░░�
 ---
 
 <div align="center">
-  <sub>Updated automatically · Nov 29, 2026</sub>
+  <sub>Updated automatically · Nov 30, 2026</sub>
 </div>
