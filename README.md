@@ -25,7 +25,7 @@
       <td width="50%" valign="top">
         <a href="https://github.com/metehankaygsz/dashline"><strong>dashline</strong></a><br />
         A minimal Android launcher for car head units — clock, weather, media controls and app shortcuts. Works down to Android 4.4, no Google Play Services required.<br />
-        <sub>Kotlin · ★ 49 · ⑂ 12</sub>
+        <sub>Kotlin · ★ 51 · ⑂ 12</sub>
       </td>
       <td width="50%" valign="top">
         <a href="https://github.com/metehankaygsz/bcm94360cd-linux"><strong>bcm94360cd-linux</strong></a><br />
@@ -61,8 +61,9 @@
 | Repository | My contributions | Stars |
 | --- | --- | ---: |
 | [MISDataGit/MISdata](https://github.com/MISDataGit/MISdata) | 5 merged PRs · 12 commits | ★ 1 |
-| [posit-dev/positron](https://github.com/posit-dev/positron) | 2 pull requests · 1 commit | ★ 4,373 |
-| [ubuntu/app-center](https://github.com/ubuntu/app-center) | 1 pull request | ★ 948 |
+| [posit-dev/positron](https://github.com/posit-dev/positron) | 2 pull requests · 1 commit | ★ 4,375 |
+| [ubuntu/app-center](https://github.com/ubuntu/app-center) | 1 pull request | ★ 949 |
+| [410979729/scope-recall-hermes](https://github.com/410979729/scope-recall-hermes) | 1 pull request | ★ 541 |
 | [posit-dev/ark](https://github.com/posit-dev/ark) | 1 pull request | ★ 343 |
 
 ## Contribution Graph
@@ -82,10 +83,10 @@
 | Public repositories | **16** |
 | Original public projects | **10** |
 | Followers | **13** |
-| Stars on original repositories | **56** |
-| Contributions in the last 12 months | **437** |
+| Stars on original repositories | **58** |
+| Contributions in the last 12 months | **438** |
 | — commits | **89** |
-| — pull requests | **12** |
+| — pull requests | **13** |
 | — code reviews | **0** |
 | — issues | **2** |
 
@@ -183,5 +184,5 @@ Recent public activity will appear here automatically.
 ---
 
 <div align="center">
-  <sub>Updated automatically · Dec 10, 2026</sub>
+  <sub>Updated automatically · Dec 11, 2026</sub>
 </div>
