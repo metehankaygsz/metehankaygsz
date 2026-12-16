@@ -61,9 +61,9 @@
 | Repository | My contributions | Stars |
 | --- | --- | ---: |
 | [MISDataGit/MISdata](https://github.com/MISDataGit/MISdata) | 5 merged PRs · 12 commits | ★ 1 |
-| [posit-dev/positron](https://github.com/posit-dev/positron) | 2 pull requests · 1 commit | ★ 4,380 |
+| [posit-dev/positron](https://github.com/posit-dev/positron) | 2 pull requests · 1 commit | ★ 4,382 |
 | [ubuntu/app-center](https://github.com/ubuntu/app-center) | 1 pull request | ★ 950 |
-| [scope-recall/scope-recall-hermes](https://github.com/scope-recall/scope-recall-hermes) | 1 pull request | ★ 543 |
+| [scope-recall/scope-recall-hermes](https://github.com/scope-recall/scope-recall-hermes) | 1 pull request | ★ 542 |
 | [posit-dev/ark](https://github.com/posit-dev/ark) | 1 pull request | ★ 344 |
 
 ## Contribution Graph
