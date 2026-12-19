@@ -63,7 +63,7 @@
 | [MISDataGit/MISdata](https://github.com/MISDataGit/MISdata) | 5 merged PRs · 12 commits | ★ 1 |
 | [posit-dev/positron](https://github.com/posit-dev/positron) | 2 pull requests · 1 commit | ★ 4,385 |
 | [ubuntu/app-center](https://github.com/ubuntu/app-center) | 1 pull request | ★ 950 |
-| [scope-recall/scope-recall-hermes](https://github.com/scope-recall/scope-recall-hermes) | 1 pull request | ★ 543 |
+| [scope-recall/scope-recall-hermes](https://github.com/scope-recall/scope-recall-hermes) | 1 pull request | ★ 542 |
 | [posit-dev/ark](https://github.com/posit-dev/ark) | 1 pull request | ★ 344 |
 
 ## Contribution Graph
@@ -179,10 +179,12 @@ C           █░░░░░░░░░░░░░░░░░░░░░�
 
 ## Recent Public Activity
 
-Recent public activity will appear here automatically.
+- **Dec 19, 2026:** Starred [bw0711/nbt-evo-wired-carplay](https://github.com/bw0711/nbt-evo-wired-carplay)
+- **Dec 19, 2026:** Starred [st1ng/nbtevo-carplay-advanced](https://github.com/st1ng/nbtevo-carplay-advanced)
+- **Dec 19, 2026:** Starred [JayJay3071/nbt-android-auto](https://github.com/JayJay3071/nbt-android-auto)
 
 ---
 
 <div align="center">
-  <sub>Updated automatically · Dec 18, 2026</sub>
+  <sub>Updated automatically · Dec 19, 2026</sub>
 </div>
