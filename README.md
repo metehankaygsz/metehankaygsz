@@ -61,10 +61,10 @@
 | Repository | My contributions | Stars |
 | --- | --- | ---: |
 | [MISDataGit/MISdata](https://github.com/MISDataGit/MISdata) | 5 merged PRs · 12 commits | ★ 1 |
-| [posit-dev/positron](https://github.com/posit-dev/positron) | 2 pull requests · 1 commit | ★ 4,386 |
-| [ubuntu/app-center](https://github.com/ubuntu/app-center) | 1 pull request | ★ 950 |
-| [scope-recall/scope-recall-hermes](https://github.com/scope-recall/scope-recall-hermes) | 1 pull request | ★ 542 |
-| [posit-dev/ark](https://github.com/posit-dev/ark) | 1 pull request | ★ 344 |
+| [posit-dev/positron](https://github.com/posit-dev/positron) | 2 pull requests · 1 commit | ★ 4,390 |
+| [ubuntu/app-center](https://github.com/ubuntu/app-center) | 1 pull request | ★ 951 |
+| [scope-recall/scope-recall-hermes](https://github.com/scope-recall/scope-recall-hermes) | 1 pull request | ★ 543 |
+| [posit-dev/ark](https://github.com/posit-dev/ark) | 1 pull request | ★ 345 |
 
 ## Contribution Graph
 
@@ -179,6 +179,8 @@ C           █░░░░░░░░░░░░░░░░░░░░░�
 
 ## Recent Public Activity
 
+- **Dec 20, 2026:** Starred [kdrcoding/bmw-headunit-carplay](https://github.com/kdrcoding/bmw-headunit-carplay)
+- **Dec 20, 2026:** Starred [oguzkarcan/EntryNav2-CarPlay](https://github.com/oguzkarcan/EntryNav2-CarPlay)
 - **Dec 19, 2026:** Starred [bw0711/nbt-evo-wired-carplay](https://github.com/bw0711/nbt-evo-wired-carplay)
 - **Dec 19, 2026:** Starred [st1ng/nbtevo-carplay-advanced](https://github.com/st1ng/nbtevo-carplay-advanced)
 - **Dec 19, 2026:** Starred [JayJay3071/nbt-android-auto](https://github.com/JayJay3071/nbt-android-auto)
@@ -186,5 +188,5 @@ C           █░░░░░░░░░░░░░░░░░░░░░�
 ---
 
 <div align="center">
-  <sub>Updated automatically · Dec 20, 2026</sub>
+  <sub>Updated automatically · Dec 21, 2026</sub>
 </div>
