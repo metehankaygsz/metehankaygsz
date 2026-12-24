@@ -84,8 +84,8 @@
 | Original public projects | **10** |
 | Followers | **13** |
 | Stars on original repositories | **62** |
-| Contributions in the last 12 months | **438** |
-| — commits | **89** |
+| Contributions in the last 12 months | **441** |
+| — commits | **92** |
 | — pull requests | **13** |
 | — code reviews | **0** |
 | — issues | **2** |
@@ -94,10 +94,10 @@
 
 | Detail | Value |
 | --- | ---: |
-| Lines of code written | **38,253** |
-| Lines deleted | **5,407** |
-| Net lines standing | **32,846** |
-| Code across public repositories | **899 KB** |
+| Lines of code written | **38,315** |
+| Lines deleted | **5,618** |
+| Net lines standing | **32,697** |
+| Code across public repositories | **900 KB** |
 | Most-used license | **GPL-3.0** (1 repositories) |
 | Longest-lived project | **reboottopayloadswitch** (6.6 years) |
 
@@ -106,16 +106,16 @@
 Automatically calculated from GitHub's language data for my current public, non-fork, non-archived repositories.
 
 <p>
-  <img src="https://img.shields.io/badge/Kotlin-26.9%25-A97BFF?style=flat-square&amp;logo=kotlin" alt="Kotlin 26.9%" />
-  <img src="https://img.shields.io/badge/Python-26.7%25-3572A5?style=flat-square&amp;logo=python" alt="Python 26.7%" />
+  <img src="https://img.shields.io/badge/Kotlin-27.0%25-A97BFF?style=flat-square&amp;logo=kotlin" alt="Kotlin 27.0%" />
+  <img src="https://img.shields.io/badge/Python-26.6%25-3572A5?style=flat-square&amp;logo=python" alt="Python 26.6%" />
   <img src="https://img.shields.io/badge/C%23-14.1%25-7355DD?style=flat-square&amp;logo=csharp" alt="C# 14.1%" />
   <img src="https://img.shields.io/badge/HTML-13.5%25-E34C26?style=flat-square&amp;logo=html5" alt="HTML 13.5%" />
   <img src="https://img.shields.io/badge/TypeScript-11.1%25-3178C6?style=flat-square&amp;logo=typescript" alt="TypeScript 11.1%" />
 </p>
 
 ```text
-Kotlin      ████████░░░░░░░░░░░░░░░░░░░░  26.9%
-Python      ███████░░░░░░░░░░░░░░░░░░░░░  26.7%
+Kotlin      ████████░░░░░░░░░░░░░░░░░░░░  27.0%
+Python      ███████░░░░░░░░░░░░░░░░░░░░░  26.6%
 C#          ████░░░░░░░░░░░░░░░░░░░░░░░░  14.1%
 HTML        ████░░░░░░░░░░░░░░░░░░░░░░░░  13.5%
 TypeScript  ███░░░░░░░░░░░░░░░░░░░░░░░░░  11.1%
@@ -179,14 +179,14 @@ C           █░░░░░░░░░░░░░░░░░░░░░�
 
 ## Recent Public Activity
 
+- **Dec 24, 2026:** Commented on [issue #5](https://github.com/metehankaygsz/dashline/issues/5) in [metehankaygsz/dashline](https://github.com/metehankaygsz/dashline)
 - **Dec 20, 2026:** Starred [kdrcoding/bmw-headunit-carplay](https://github.com/kdrcoding/bmw-headunit-carplay)
 - **Dec 20, 2026:** Starred [oguzkarcan/EntryNav2-CarPlay](https://github.com/oguzkarcan/EntryNav2-CarPlay)
 - **Dec 19, 2026:** Starred [bw0711/nbt-evo-wired-carplay](https://github.com/bw0711/nbt-evo-wired-carplay)
 - **Dec 19, 2026:** Starred [st1ng/nbtevo-carplay-advanced](https://github.com/st1ng/nbtevo-carplay-advanced)
-- **Dec 19, 2026:** Starred [JayJay3071/nbt-android-auto](https://github.com/JayJay3071/nbt-android-auto)
 
 ---
 
 <div align="center">
-  <sub>Updated automatically · Dec 23, 2026</sub>
+  <sub>Updated automatically · Dec 24, 2026</sub>
 </div>
