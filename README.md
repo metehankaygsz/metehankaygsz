@@ -25,7 +25,7 @@
       <td width="50%" valign="top">
         <a href="https://github.com/metehankaygsz/dashline"><strong>dashline</strong></a><br />
         A minimal Android launcher for car head units — clock, weather, media controls and app shortcuts. Works down to Android 4.4, no Google Play Services required.<br />
-        <sub>Kotlin · ★ 55 · ⑂ 12</sub>
+        <sub>Kotlin · ★ 56 · ⑂ 12</sub>
       </td>
       <td width="50%" valign="top">
         <a href="https://github.com/metehankaygsz/bcm94360cd-linux"><strong>bcm94360cd-linux</strong></a><br />
@@ -62,8 +62,8 @@
 | --- | --- | ---: |
 | [MISDataGit/MISdata](https://github.com/MISDataGit/MISdata) | 5 merged PRs · 12 commits | ★ 1 |
 | [posit-dev/positron](https://github.com/posit-dev/positron) | 2 pull requests · 1 commit | ★ 4,395 |
-| [ubuntu/app-center](https://github.com/ubuntu/app-center) | 1 pull request | ★ 952 |
-| [scope-recall/scope-recall-hermes](https://github.com/scope-recall/scope-recall-hermes) | 1 pull request | ★ 548 |
+| [ubuntu/app-center](https://github.com/ubuntu/app-center) | 1 pull request | ★ 954 |
+| [scope-recall/scope-recall-hermes](https://github.com/scope-recall/scope-recall-hermes) | 1 pull request | ★ 551 |
 | [posit-dev/ark](https://github.com/posit-dev/ark) | 1 pull request | ★ 344 |
 
 ## Contribution Graph
@@ -83,9 +83,9 @@
 | Public repositories | **16** |
 | Original public projects | **10** |
 | Followers | **13** |
-| Stars on original repositories | **62** |
-| Contributions in the last 12 months | **441** |
-| — commits | **92** |
+| Stars on original repositories | **63** |
+| Contributions in the last 12 months | **444** |
+| — commits | **95** |
 | — pull requests | **13** |
 | — code reviews | **0** |
 | — issues | **2** |
@@ -94,10 +94,10 @@
 
 | Detail | Value |
 | --- | ---: |
-| Lines of code written | **38,315** |
-| Lines deleted | **5,618** |
-| Net lines standing | **32,697** |
-| Code across public repositories | **900 KB** |
+| Lines of code written | **40,087** |
+| Lines deleted | **6,477** |
+| Net lines standing | **33,610** |
+| Code across public repositories | **926 KB** |
 | Most-used license | **GPL-3.0** (1 repositories) |
 | Longest-lived project | **reboottopayloadswitch** (6.6 years) |
 
@@ -106,21 +106,21 @@
 Automatically calculated from GitHub's language data for my current public, non-fork, non-archived repositories.
 
 <p>
-  <img src="https://img.shields.io/badge/Kotlin-27.0%25-A97BFF?style=flat-square&amp;logo=kotlin" alt="Kotlin 27.0%" />
-  <img src="https://img.shields.io/badge/Python-26.6%25-3572A5?style=flat-square&amp;logo=python" alt="Python 26.6%" />
-  <img src="https://img.shields.io/badge/C%23-14.1%25-7355DD?style=flat-square&amp;logo=csharp" alt="C# 14.1%" />
-  <img src="https://img.shields.io/badge/HTML-13.5%25-E34C26?style=flat-square&amp;logo=html5" alt="HTML 13.5%" />
-  <img src="https://img.shields.io/badge/TypeScript-11.1%25-3178C6?style=flat-square&amp;logo=typescript" alt="TypeScript 11.1%" />
+  <img src="https://img.shields.io/badge/Kotlin-29.0%25-A97BFF?style=flat-square&amp;logo=kotlin" alt="Kotlin 29.0%" />
+  <img src="https://img.shields.io/badge/Python-25.9%25-3572A5?style=flat-square&amp;logo=python" alt="Python 25.9%" />
+  <img src="https://img.shields.io/badge/C%23-13.7%25-7355DD?style=flat-square&amp;logo=csharp" alt="C# 13.7%" />
+  <img src="https://img.shields.io/badge/HTML-13.1%25-E34C26?style=flat-square&amp;logo=html5" alt="HTML 13.1%" />
+  <img src="https://img.shields.io/badge/TypeScript-10.8%25-3178C6?style=flat-square&amp;logo=typescript" alt="TypeScript 10.8%" />
 </p>
 
 ```text
-Kotlin      ████████░░░░░░░░░░░░░░░░░░░░  27.0%
-Python      ███████░░░░░░░░░░░░░░░░░░░░░  26.6%
-C#          ████░░░░░░░░░░░░░░░░░░░░░░░░  14.1%
-HTML        ████░░░░░░░░░░░░░░░░░░░░░░░░  13.5%
-TypeScript  ███░░░░░░░░░░░░░░░░░░░░░░░░░  11.1%
-C++         █░░░░░░░░░░░░░░░░░░░░░░░░░░░   2.0%
-Assembly    █░░░░░░░░░░░░░░░░░░░░░░░░░░░   1.5%
+Kotlin      ████████░░░░░░░░░░░░░░░░░░░░  29.0%
+Python      ███████░░░░░░░░░░░░░░░░░░░░░  25.9%
+C#          ████░░░░░░░░░░░░░░░░░░░░░░░░  13.7%
+HTML        ████░░░░░░░░░░░░░░░░░░░░░░░░  13.1%
+TypeScript  ███░░░░░░░░░░░░░░░░░░░░░░░░░  10.8%
+C++         █░░░░░░░░░░░░░░░░░░░░░░░░░░░   1.9%
+Assembly    █░░░░░░░░░░░░░░░░░░░░░░░░░░░   1.4%
 Shell       █░░░░░░░░░░░░░░░░░░░░░░░░░░░   1.4%
 CSS         █░░░░░░░░░░░░░░░░░░░░░░░░░░░   1.0%
 C           █░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.9%
@@ -188,5 +188,5 @@ C           █░░░░░░░░░░░░░░░░░░░░░�
 ---
 
 <div align="center">
-  <sub>Updated automatically · Dec 28, 2026</sub>
+  <sub>Updated automatically · Dec 29, 2026</sub>
 </div>
