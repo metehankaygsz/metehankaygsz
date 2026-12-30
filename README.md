@@ -30,7 +30,7 @@
       <td width="50%" valign="top">
         <a href="https://github.com/metehankaygsz/bcm94360cd-linux"><strong>bcm94360cd-linux</strong></a><br />
         Offline Broadcom BCM94360CD and BCM4360 Wi-Fi driver installer for Ubuntu Linux<br />
-        <sub>Shell · ★ 4 · ⑂ 1</sub>
+        <sub>Shell · ★ 5 · ⑂ 1</sub>
       </td>
     </tr>
     <tr>
@@ -61,9 +61,9 @@
 | Repository | My contributions | Stars |
 | --- | --- | ---: |
 | [MISDataGit/MISdata](https://github.com/MISDataGit/MISdata) | 5 merged PRs · 12 commits | ★ 1 |
-| [posit-dev/positron](https://github.com/posit-dev/positron) | 2 pull requests · 1 commit | ★ 4,395 |
+| [posit-dev/positron](https://github.com/posit-dev/positron) | 2 pull requests · 1 commit | ★ 4,394 |
 | [ubuntu/app-center](https://github.com/ubuntu/app-center) | 1 pull request | ★ 954 |
-| [scope-recall/scope-recall-hermes](https://github.com/scope-recall/scope-recall-hermes) | 1 pull request | ★ 551 |
+| [scope-recall/scope-recall-hermes](https://github.com/scope-recall/scope-recall-hermes) | 1 pull request | ★ 552 |
 | [posit-dev/ark](https://github.com/posit-dev/ark) | 1 pull request | ★ 344 |
 
 ## Contribution Graph
@@ -83,7 +83,7 @@
 | Public repositories | **16** |
 | Original public projects | **10** |
 | Followers | **13** |
-| Stars on original repositories | **63** |
+| Stars on original repositories | **64** |
 | Contributions in the last 12 months | **444** |
 | — commits | **95** |
 | — pull requests | **13** |
@@ -98,7 +98,7 @@
 | Lines deleted | **6,477** |
 | Net lines standing | **33,610** |
 | Code across public repositories | **926 KB** |
-| Most-used license | **GPL-3.0** (1 repositories) |
+| Most-used license | **MIT** (1 repositories) |
 | Longest-lived project | **reboottopayloadswitch** (6.6 years) |
 
 ## Languages
@@ -188,5 +188,5 @@ C           █░░░░░░░░░░░░░░░░░░░░░�
 ---
 
 <div align="center">
-  <sub>Updated automatically · Dec 29, 2026</sub>
+  <sub>Updated automatically · Dec 30, 2026</sub>
 </div>
