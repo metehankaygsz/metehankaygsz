@@ -63,8 +63,8 @@
 | [MISDataGit/MISdata](https://github.com/MISDataGit/MISdata) | 5 merged PRs · 12 commits | ★ 1 |
 | [posit-dev/positron](https://github.com/posit-dev/positron) | 2 pull requests · 1 commit | ★ 4,394 |
 | [ubuntu/app-center](https://github.com/ubuntu/app-center) | 1 pull request | ★ 954 |
-| [scope-recall/scope-recall-hermes](https://github.com/scope-recall/scope-recall-hermes) | 1 pull request | ★ 552 |
-| [posit-dev/ark](https://github.com/posit-dev/ark) | 1 pull request | ★ 344 |
+| [scope-recall/scope-recall-hermes](https://github.com/scope-recall/scope-recall-hermes) | 1 pull request | ★ 553 |
+| [posit-dev/ark](https://github.com/posit-dev/ark) | 1 pull request | ★ 345 |
 
 ## Contribution Graph
 
@@ -99,7 +99,7 @@
 | Net lines standing | **33,610** |
 | Code across public repositories | **926 KB** |
 | Most-used license | **MIT** (1 repositories) |
-| Longest-lived project | **reboottopayloadswitch** (6.6 years) |
+| Longest-lived project | **reboottopayloadswitch** (6.7 years) |
 
 ## Languages
 
@@ -188,5 +188,5 @@ C           █░░░░░░░░░░░░░░░░░░░░░�
 ---
 
 <div align="center">
-  <sub>Updated automatically · Dec 30, 2026</sub>
+  <sub>Updated automatically · Dec 31, 2026</sub>
 </div>
